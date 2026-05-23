@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;netstandard2.0</TargetFrameworks>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>Geometry-Compute-HPC</AssemblyName> 
+    <Version>1.0.0</Version>
+    <Authors>Shahabks</Authors>
+    <Company>Geometry-Compute-HPC</Company>
+    <Description>High-performance geometry compute engine with C++/C# hybrid architecture.</Description>
+    <Copyright>Copyright © 2024</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Buffers" Version="4.5.1" />
+    <PackageReference Include="System.Memory" Version="4.5.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="1.cs" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,28 @@
+## Visual Studio / .NET build artifacts
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## C++ build artifacts
+*.obj
+*.pdb
+*.lib
+*.exp
+*.ilk
+*.exe
+*.dll
+
+## Rhino/Grasshopper temp files
+*.ghx
+*.bak
+*.tmp
+
+## VS Code
+.vscode/
+
+## OS files
+.DS_Store
+Thumbs.db
